@@ -1,12 +1,15 @@
 {
   "name": "alpha-solutions",
-  "owner": { "name": "Alpha Solutions", "url": "https://www.alpha-solutions.com" },
+  "description": "Free, open-source skills for AI assistants from Alpha Solutions",
+  "owner": {
+    "name": "Alpha Solutions",
+    "url": "https://www.alpha-solutions.com"
+  },
   "plugins": [
     {
       "name": "readiness-assistant",
       "source": "./plugins/readiness-assistant",
-      "description": "Helps a business owner get organized for security and software updates: builds a plain-language readiness plan and checks official sources for what's new.",
-      "version": "0.1.0"
+      "description": "Helps a business owner get organized for security and software updates: builds a plain-language readiness plan and checks official sources for what's new."
     }
   ]
 }
