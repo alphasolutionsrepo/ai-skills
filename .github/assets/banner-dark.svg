@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Alpha Solutions AI Skills: free, open-source add-ons for the AI assistant you already use">
+  <rect width="1280" height="360" rx="20" fill="#0e1624"/>
+  <g fill="none" stroke="#1f2d45" stroke-width="2">
+    <circle cx="1090" cy="180" r="230"/>
+    <circle cx="1090" cy="180" r="160"/>
+    <circle cx="1090" cy="180" r="90"/>
+  </g>
+  <g>
+    <rect x="1000" y="92" width="180" height="44" rx="22" fill="#1c2a40"/>
+    <text x="1090" y="121" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#e8edf5">Build my plan</text>
+    <rect x="1015" y="158" width="150" height="44" rx="22" fill="#3b82f6"/>
+    <text x="1090" y="187" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#ffffff">What's new</text>
+    <rect x="985" y="224" width="210" height="44" rx="22" fill="#1c2a40"/>
+    <text x="1090" y="253" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#e8edf5">More skills coming</text>
+  </g>
+  <text x="80" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#3b82f6">ALPHA SOLUTIONS</text>
+  <text x="80" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="76" font-weight="700" fill="#e8edf5">AI Skills</text>
+  <text x="80" y="250" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#9eabc0">Free add-ons for the AI assistant you already use.</text>
+  <text x="80" y="286" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#9eabc0">Plain text. Nothing hidden. Easy to follow.</text>
+</svg>

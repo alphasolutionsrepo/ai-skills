@@ -1,51 +1,108 @@
-# Readiness Assistant
+<div align="center">
 
-A free add-on for your AI assistant that helps you get organized for security and software updates. It is written for business owners and managers, not IT specialists.
+# 🧭 Readiness Assistant
 
-Shared by [Alpha Solutions](https://www.alpha-solutions.com).
+**Get your business organized for security and software updates, using the AI assistant you already have.**
 
-## What it does
+[![License](https://img.shields.io/github/license/alphasolutionsrepo/ai-skills?color=2e8555)](../../LICENSE)
+[![Works with](https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini-101b2d)](#start-in-two-minutes)
+[![No code](https://img.shields.io/badge/no%20code-plain%20text-6b7280)](skills/readiness-assistant/SKILL.md)
+[![Free](https://img.shields.io/badge/price-free-0b5fd8)](../../LICENSE)
 
-**Build my plan.** The assistant asks a few plain-language questions about your business and the software it depends on, then writes a short readiness plan:
+[Start in two minutes](#start-in-two-minutes) · [What you get](#what-you-get) · [What it does not do](#what-it-does-not-do) · [All skills](../../README.md)
 
-1. What matters most, ranked
-2. What you run, and who looks after it
-3. Who owns this, and how they work
-4. Dates to put on the calendar, and a budget checklist
+</div>
 
-It ends with three things to do this week.
+---
 
-**What's new.** The assistant checks official sources such as NIST, CISA and the UK's National Cyber Security Centre, plus the providers you use. It tells you what changed, links to every original, and says whether it affects your systems.
+> **You cannot control the announcements. You can control how ready you are.**
+
+Security updates and deadlines are arriving faster than they used to. This assistant helps a business owner or manager get organized for them, in plain language, without needing to be an IT specialist.
+
+Shared free by [Alpha Solutions](https://www.alpha-solutions.com).
+
+## Start in two minutes
+
+1. Open **[the copy-and-paste version](../../prompt/readiness-assistant-prompt.md)** and copy all of it.
+2. Start a new chat in Claude, ChatGPT, Gemini or another assistant.
+3. Paste, send, and answer **"Build my plan"** or **"What's new"** when it asks.
+
+There is nothing to install, and it works for that one conversation. To keep it permanently, see [Install it in Claude](#install-it-in-claude).
+
+## What you get
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📝 Build my plan</h3>
+      A short interview, then a four-page readiness plan:
+      <br><br>
+      1. <b>What matters most</b>, ranked<br>
+      2. <b>What you run</b>, and who looks after it<br>
+      3. <b>Who owns this</b>, and how they work<br>
+      4. <b>Dates and budget</b>: what to put on the calendar and what to set money aside for
+      <br><br>
+      It ends with three things to do this week.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📡 What's new</h3>
+      A check of official sources, such as NIST, CISA and the UK's National Cyber Security Centre, plus the providers you use.
+      <br><br>
+      For each item you get:
+      <br><br>
+      • what changed, in plain words<br>
+      • the date and a link to the original<br>
+      • whether it is official, from a provider, or press<br>
+      • whether it affects your systems
+    </td>
+  </tr>
+</table>
+
+### What a plan looks like
+
+```
+Page 1: What matters most
+
+Rank  System            Why it ranks here
+1     Online store      Customers log in over the internet, it holds their
+                        details, and we cannot take orders without it.
+2     Order tracking    Custom-built in 2019 and looked after by one person.
+                        Customers log in to it.
+
+Do these three things this week
+1. Name one person as the owner of security and software updates.
+2. Ask your website host whether certificate renewal is automatic.
+3. Put a budget line for upgrades into January's planning.
+```
+
+## Things to try
+
+| Say this | What happens |
+|---|---|
+| "Help me get my business ready for security updates." | It starts the interview for your plan. |
+| "What's new in security this week? We use Shopify and Microsoft 365." | It checks the official sources and your providers. |
+| "I saw a headline about the NSA and encryption. What should I do?" | A short, calm answer about who it applies to, then an offer to build your plan. |
 
 ## What it does not do
 
-- It is not a security audit. It organizes what you tell it and cannot see your systems, so it will not tell you that something is secure or compliant.
-- It does not give encryption or legal advice.
-- It never needs passwords, access codes or customer data. Do not paste them in.
+- **It is not a security audit.** It organizes what you tell it and cannot see your systems, so it will not say that something is secure or compliant.
+- **It does not give encryption or legal advice.** It points you to the right kind of specialist.
+- **It never needs passwords, access codes or customer data.** Do not paste them in.
+- **It does not estimate costs.** It lists the budget lines and tells you who can give you figures.
 
-## How to use it
-
-### The quick way: copy and paste
-
-This works in Claude, ChatGPT, Gemini and most other assistants, with nothing to install.
-
-1. Open [prompt/readiness-assistant-prompt.md](../../prompt/readiness-assistant-prompt.md) and copy all of it.
-2. Start a new chat in your assistant, paste, and send.
-3. Answer "Build my plan" or "What's new" when it asks.
-
-The assistant follows these instructions for that one conversation. Paste again when you start a new chat.
-
-### Install it in Claude
+## Install it in Claude
 
 Installing keeps the assistant available in every conversation.
 
-**Claude app**
+**Claude app:** open **Plugins** → **Add** → **Add marketplace**, and enter:
 
-1. Open **Plugins**, choose **Add**, then **Add marketplace**.
-2. Enter `alphasolutionsrepo/ai-skills`.
-3. Install **readiness-assistant** from the list.
+```
+alphasolutionsrepo/ai-skills
+```
 
-**Claude Code**
+Then install **readiness-assistant** from the list.
+
+**Claude Code:**
 
 ```
 /plugin marketplace add alphasolutionsrepo/ai-skills
@@ -54,22 +111,20 @@ Installing keeps the assistant available in every conversation.
 
 Then ask: "Help me get my business ready for security updates."
 
-### Other assistants that support Agent Skills
-
-The skill follows the open [Agent Skills](https://agentskills.io) format. Copy the folder [`skills/readiness-assistant`](skills/readiness-assistant) into your assistant's skills folder. If your assistant has no way to add a skill from a folder, use the copy-and-paste version above.
+**Other assistants that support [Agent Skills](https://agentskills.io):** copy the folder [`skills/readiness-assistant`](skills/readiness-assistant) into your assistant's skills folder. If your assistant has no way to add a skill, use the copy-and-paste version.
 
 ## Check before you rely on it
 
-- **The dates have a "last verified" stamp.** See [known-dates.md](skills/readiness-assistant/references/known-dates.md). Rules change; confirm a date at its source before you plan around it.
-- **"What's new" needs web access.** If your assistant cannot browse the web, it will say so and give you the list of sources to check yourself.
+- **The dates have a "last verified" stamp.** See [known-dates.md](skills/readiness-assistant/references/known-dates.md). Rules change, so confirm a date at its source before you plan around it.
+- **"What's new" needs web access.** If your assistant cannot browse the web, it will say so and give you the sources to check yourself.
 - **Read your AI provider's data terms** before sharing details about your business.
 - **An AI assistant can make mistakes.** Treat the plan as a starting point and have the people who maintain your systems confirm the details.
 
-The skill is plain text with no code, so you can read exactly what it tells your assistant to do: start with [SKILL.md](skills/readiness-assistant/SKILL.md).
+You can read exactly what the assistant is told to do in [SKILL.md](skills/readiness-assistant/SKILL.md).
 
 ## Feedback
 
-Suggestions and corrections are welcome. Open an issue or a pull request, especially if a source link has moved or a date has changed.
+Suggestions and corrections are welcome. [Open an issue](https://github.com/alphasolutionsrepo/ai-skills/issues/new) or a pull request, especially if a source link has moved or a date has changed.
 
 ## License
 

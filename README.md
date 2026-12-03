@@ -1,10 +1,23 @@
 <div align="center">
 
-# Alpha Solutions AI Skills
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg">
+  <img alt="Alpha Solutions AI Skills: free, open-source add-ons for the AI assistant you already use" src=".github/assets/banner-light.svg" width="100%">
+</picture>
+
+<br>
+<br>
+
+[![License](https://img.shields.io/github/license/alphasolutionsrepo/ai-skills?color=2e8555)](LICENSE)
+[![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-0b5fd8)](https://agentskills.io)
+[![Works with](https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini-101b2d)](#get-started-in-two-minutes)
+[![No code](https://img.shields.io/badge/no%20code-plain%20text-6b7280)](#what-is-this)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-1c5cab)](CONTRIBUTING.md)
 
 **Free, open-source add-ons for the AI assistant you already use, with instructions anyone can follow.**
 
-[Alpha Solutions](https://www.alpha-solutions.com) · [What's available](#whats-available) · [How to use one](#how-to-use-one) · [Contributing](CONTRIBUTING.md)
+[Skills](#skills) · [Get started](#get-started-in-two-minutes) · [How it works](#how-it-works) · [Contributing](CONTRIBUTING.md) · [Alpha Solutions](https://www.alpha-solutions.com)
 
 </div>
 
@@ -12,38 +25,65 @@
 
 ## What is this?
 
-Alpha Solutions builds and maintains business software. This repository is where we share the AI helpers we write along the way, so that anyone can use them with Claude, ChatGPT, Gemini or another assistant.
+Alpha Solutions builds and maintains business software. This is where we share the AI helpers we write along the way.
 
-Each one is a **skill**: a plain-text set of instructions that teaches an assistant how to do one job well. There is no code to run and nothing hidden. You can open any skill and read exactly what it tells your assistant to do.
+Each one is a **skill**: a plain-text set of instructions that teaches your assistant to do one job well. You can open any skill and read exactly what it tells your assistant to do.
 
-- **Made for people who are not IT specialists.** Every skill comes with a copy-and-paste version that needs no installation.
-- **Honest about limits.** Each skill says what it does not do, and none of them asks for passwords or customer data.
-- **Built on an open format.** Skills follow the [Agent Skills](https://agentskills.io) standard, so they are not tied to one AI provider.
+## Skills
 
-## What's available
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3>🧭 Readiness Assistant</h3>
+      Get your business organized for security and software updates, in plain language.
+      <br><br>
+      <b>Build my plan</b> asks a few questions and writes a short readiness plan: what matters most, what you run, who owns it, key dates and a budget checklist.
+      <br>
+      <b>What's new</b> checks official sources such as NIST, CISA and the UK's NCSC, and tells you what changed and whether it affects you.
+      <br><br>
+      <a href="plugins/readiness-assistant/README.md"><b>Read the guide →</b></a> &nbsp;·&nbsp; <a href="prompt/readiness-assistant-prompt.md">Copy-and-paste version</a>
+    </td>
+  </tr>
+</table>
 
-| Skill | What it helps with | Guide |
-|---|---|---|
-| **Readiness Assistant** | Getting a business organized for security and software updates. It builds a short readiness plan (what matters most, what you run, who owns it, dates and budget) and checks official sources for what's new. | [Read the guide](plugins/readiness-assistant/README.md) |
+More skills will be added here as we publish them.
 
-More will be added here as we publish them.
+## Why use these
 
-## How to use one
+<table>
+  <tr>
+    <td width="50%" valign="top">🙋 <b>Made for non-specialists</b><br>Written for business owners and managers. No jargon, and "I don't know" is always an acceptable answer.</td>
+    <td width="50%" valign="top">📋 <b>Nothing to install</b><br>Every skill has a copy-and-paste version that works in a normal chat.</td>
+  </tr>
+  <tr>
+    <td valign="top">🔍 <b>Nothing hidden</b><br>Skills are plain text with no code. Read them before you use them.</td>
+    <td valign="top">🧱 <b>Honest about limits</b><br>Each skill says what it does not do, and none asks for passwords or customer data.</td>
+  </tr>
+  <tr>
+    <td valign="top">🔗 <b>Sources you can check</b><br>Facts come with a link to the organization that published them and a "last verified" date.</td>
+    <td valign="top">🔓 <b>Open format</b><br>Built on the <a href="https://agentskills.io">Agent Skills</a> standard, so you are not tied to one AI provider. MIT licensed.</td>
+  </tr>
+</table>
 
-### The quick way: copy and paste
+## Get started in two minutes
 
-This works in almost any assistant.
+### 1. Copy and paste (works almost anywhere)
 
-1. Open the skill's file in the [prompt](prompt) folder and copy all of it.
-2. Start a new chat in your assistant, paste, and send.
+1. Open a skill's file in the [`prompt`](prompt) folder and copy all of it.
+2. Start a new chat in Claude, ChatGPT, Gemini or another assistant.
+3. Paste and send. The assistant takes it from there.
 
-The assistant follows the instructions for that one conversation.
-
-### Install in Claude
+### 2. Or install it in Claude
 
 Installing keeps a skill available in every conversation.
 
-**Claude app:** open **Plugins**, choose **Add**, then **Add marketplace**, and enter `alphasolutionsrepo/ai-skills`. Then install the skill you want from the list.
+**Claude app:** open **Plugins** → **Add** → **Add marketplace**, and enter:
+
+```
+alphasolutionsrepo/ai-skills
+```
+
+Then install the skill you want from the list.
 
 **Claude Code:**
 
@@ -52,9 +92,16 @@ Installing keeps a skill available in every conversation.
 /plugin install readiness-assistant@alpha-solutions
 ```
 
-### Other assistants
+## How it works
 
-Each skill's guide explains what to copy and where. If your assistant has no way to add a skill, use the copy-and-paste version.
+```mermaid
+flowchart LR
+  Y["You<br/>a question in plain words"] --> A["Your AI assistant<br/>Claude · ChatGPT · Gemini"]
+  S["A skill from this repository<br/>plain-text instructions"] --> A
+  A --> O["A useful result<br/>a plan · an update · next steps"]
+```
+
+A skill does not add software to your computer. It gives your assistant a method to follow: which questions to ask, what to produce, and what to leave to a specialist.
 
 ## Before you rely on a skill
 
